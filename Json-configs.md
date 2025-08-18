@@ -1,4 +1,5 @@
 Whitelist, blacklist and required mods list use json formatting. You can edit them manually or use the Config Generator.
+
 See also: [config.yml](config.yml.md)
 
 # Config Generator

@@ -1,5 +1,3 @@
-# Config.yml
-
 The `config.yml` file is used to configure the ModObserver plugin. Below is a sample configuration file with explanations for each section.
 
 ```yaml
