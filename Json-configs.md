@@ -1,6 +1,6 @@
 Whitelist, blacklist and required mods list use json formatting. You can edit them manually or use the Config Generator.
 
-See also: [config.yml](config.yml.md)
+See also: [config.yml](https://github.com/Sn0wix/Mod-Observer/wiki/config.yml)
 
 # Config Generator
 This tool, accesible through [Modmenu](https://modrinth.com/mod/modmenu), generates a config file containing all the loaded mods. You can adjust which parameters are used. The generated file is located in /config/mod_observer/{date}T{time}.json
