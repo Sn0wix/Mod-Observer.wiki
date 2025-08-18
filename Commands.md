@@ -5,7 +5,7 @@ See also: [config.yml](https://github.com/Sn0wix/Mod-Observer/wiki/config.yml)
 
 # /modobserver
 - ## help
-  Diplayes the help message
+  Diplays the help message
 - ## getMods {player}
   Displays the mods a specified player is using.
 - ## getModsRaw {player}
