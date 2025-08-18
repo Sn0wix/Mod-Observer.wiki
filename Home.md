@@ -12,6 +12,8 @@ ModObserver is a mod-plugin combo that lets manage mods used by the players. In 
 - **Server config generator**
 
 # Frequently Asked Questions (FAQ)
+## Which version of the plugin is compatible with which version of the mod?
+You need to have the same minor and major version of the mod as of the plugin. For example, 2.1.x plugin is compatible only with 2.1.x mod. You can not use 2.0.x mod with it.
 ## Does the plugin work only on Paper?
 The plugin is tested to work with Paper, but it should work on Paper's forks just fine.
 ## Is the mod compatible with Forge?
