@@ -29,6 +29,7 @@ modobserver-kick-message: "<red>Your mods don’t match the server’s requireme
 
 modobserver-required-message: "<red><bold>ModObserver is missing!</bold></red>\nThis server uses ModObserver to check and manage mods. You’ll need to install it before you can join.\n\nDownload it here:\n<gold>curseforge.com/minecraft/mc-mods/mod-observer</gold>\n<dark_green>modrinth.com/mod/mod-observer</dark_green>"
 # This message is displayed to players who do not have the mod installed.
+# Read about message formatting here: https://docs.advntr.dev/minimessage/format.html
 
 ignored-players:
     - "Sn0wix_"
