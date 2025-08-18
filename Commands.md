@@ -1,5 +1,6 @@
-You can use the /modobserver command to partialy configure the plugin. This can be disabled in the [config.yml](https://github.com/Sn0wix/Mod-Observer/wiki/config.yml) file.
+You can use the /modobserver command to partialy configure the plugin.
 Players need /op permissions to use the command.
+
 See also: [config.yml](https://github.com/Sn0wix/Mod-Observer/wiki/config.yml)
 
 # /modobserver
