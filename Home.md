@@ -1,6 +1,7 @@
 # About ModObserver
 ModObserver is a mod-plugin combo that lets manage mods used by the players. In order for the plugin to work, players must install the Fabric mod.
 
+*This wiki is relevant for ModObserver v3 and above. Lower versions have the documentation directly in the config.yml file.*
 # Frequently Asked Questions (FAQ)
 ## Does the plugin work only on Paper?
 The plugin is tested to work with Paper, but it should work on Paper's forks just fine.
