@@ -6,6 +6,8 @@ ModObserver is a mod-plugin combo that lets manage mods used by the players. In 
 - **Blacklist**
 - **Required mods list**
 - **Ignored players list**
+- **PlayerBlacklist**
+- **Optional ModObserver requirement**
 - **SHA-256 file integrity verification**
 - **Nested mods checking**
 - **Incompatible mods GUI**
