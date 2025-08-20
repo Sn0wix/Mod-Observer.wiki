@@ -26,7 +26,7 @@ modobserver-required: true
 # If this setting is set to false, players don't have to join with ModObserver installed
 
 blacklisetd-players:
-- "Hacker"
+    - "Hacker123"
 # If modobserver-required is set to false, you can use this list to force specific players to use ModObserver
 
 modobserver-kick-message: "<red>Your mods don’t match the server’s requirements. Please review them and try again.</red>"
