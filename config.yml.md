@@ -22,6 +22,13 @@ allow-command-interface: true
 # This setting allows admins to use the command interface
 # If set to false, the command interface will be disabled.
 
+modobserver-required: true
+# If this setting is set to false, players don't have to join with ModObserver installed
+
+blacklisetd-players:
+- "Hacker"
+# If modobserver-required is set to false, you can use this list to force specific players to use ModObserver
+
 modobserver-kick-message: "<red>Your mods don’t match the server’s requirements. Please review them and try again.</red>"
 # This message is displayed to players when they are kicked from the server due to mod mismatches.
 
