@@ -23,7 +23,7 @@ allow-command-interface: true
 # If set to false, the command interface will be disabled.
 
 modobserver-required: true
-# If this setting is set to false, players don't have to join with ModObserver installed
+# If this setting is set to false, players don't need to have ModObserver installed
 
 blacklisetd-players:
     - "Hacker123"
