@@ -7,7 +7,7 @@ mode: "whitelist" # Options: "whitelist" or "blacklist"
 fabric-api-autodetect: false
 # This setting allows the plugin to automatically detect Fabric API mods.
 # If set to true, it will automatically include Fabric API mods in the list of whitelisted/blacklisted mods.
-# Fabric api is anything named "fabric-[something]-v[number]" and these modids: "mixinextras", "fabric-api", "fabricloader", "fabric-api-base", "minecraft", "java", "fabric-renderer-indigo".
+# Fabric api is considered to be anything named "fabric-[something]-v[number]" and these modids: "mixinextras", "fabric-api", "fabricloader", "fabric-api-base", "minecraft", "java", "fabric-renderer-indigo".
 
 use-hashes: false
 # This setting determines whether to use SHA-256 hashes for mod verification.
